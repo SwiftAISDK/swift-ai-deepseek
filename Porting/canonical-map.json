@@ -40,7 +40,8 @@
       "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/DeepSeekResponsesModel.swift",
       "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/DeepSeekResponsesRequest.swift",
       "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/DeepSeekResponsesStreaming.swift",
-      "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/DeepSeekToolsAndParsing.swift"
+      "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/DeepSeekToolsAndParsing.swift",
+      "Packages/swift-ai-deepseek/Sources/SwiftAIDeepSeek/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Packages/swift-ai-deepseek/Tests/SwiftAIDeepSeekTests/DeepSeekChatUpstreamParityTests.swift",

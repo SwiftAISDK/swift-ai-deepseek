@@ -40,7 +40,8 @@
       "Sources/SwiftAIDeepSeek/DeepSeekResponsesModel.swift",
       "Sources/SwiftAIDeepSeek/DeepSeekResponsesRequest.swift",
       "Sources/SwiftAIDeepSeek/DeepSeekResponsesStreaming.swift",
-      "Sources/SwiftAIDeepSeek/DeepSeekToolsAndParsing.swift"
+      "Sources/SwiftAIDeepSeek/DeepSeekToolsAndParsing.swift",
+      "Sources/SwiftAIDeepSeek/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIDeepSeekTests/DeepSeekChatUpstreamParityTests.swift",
