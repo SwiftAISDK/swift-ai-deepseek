@@ -5,7 +5,7 @@ public func deepSeekModelCapabilities(_ modelID: String) -> AIModelCapabilityDes
     publishedModelCatalog.description(for: modelID)
 }
 
-// Source: @ai-sdk/deepseek@3.0.94 published model capability lookup.
+// Source: @ai-sdk/deepseek@3.0.98 published model capability lookup.
 private let publishedModelCatalog = try! AIModelCapabilityCatalog(
     provider: "deepseek",
     groupsJSON: #"""
